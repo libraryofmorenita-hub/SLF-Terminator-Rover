@@ -16,7 +16,9 @@ The spotted lanternfly feeds on grapevines, fruit trees, nursery plants and hard
 - **Autonomous movement** along a line-tracking path, with four motion sensors, one on each side.
 - **Remote control** through a front camera and a game controller.
 - **Scheduled spraying:** a servo turns a custom 3D-printed probe that presses the insecticide sprayer's button during the rover's final autonomous lap of the day.
-- **A bug trap:** a laser-cut plexiglass box with 3D-printed vents that hold peppermint oil as a lure and let insects in but not out. A live milkweed plant sits inside in a 3D-printed holder. Lanternflies that feed on it die from its cardiac glycosides.
+- **A bug trap:** a laser-cut plexiglass box with 3D-printed vents that let insects in but not out. A live milkweed plant sits inside in a 3D-printed holder as both bait and weapon: lanternflies are drawn to it and die after feeding on it. The team also tested peppermint oil in the vents as a possible lure.
+
+Penn State greenhouse trials since then found common milkweed killed about 90% of adult lanternflies within 24 hours. The toxin is still unidentified, and field trials are under way.
 
 In the final demonstration ARNOLD drove its autonomous laps and fired the sprayer on schedule.
 
@@ -53,3 +55,4 @@ From the proposal's future development ideas: mapping the areas where lanternfli
 - [Scientists examine potential economic impact of spotted lanternfly in Pennsylvania (Penn State, January 15, 2020)](https://www.psu.edu/news/research/story/scientists-examine-potential-economic-impact-spotted-lanternfly-pa)
 - [Loyola's arboretum recertification (Loyola University Maryland, April 22, 2025)](https://www.loyola.edu/news/2025/0422-loyola-arboretum-recertification.html)
 - [Milkweed as an Eco-friendly Tactic for Spotted Lanternfly Control, SARE LNE25-494R (Penn State, 2025)](https://projects.sare.org/project-reports/lne25-494r)
+- [Is milkweed the nemesis needed for spotted lanternflies? (Penn State, Great Lakes Now, September 2026)](https://www.greatlakesnow.org/2026/09/29/is-milkweed-nemesis-needed-spotted-lanternflies/)
